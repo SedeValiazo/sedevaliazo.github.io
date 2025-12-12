@@ -1,0 +1,73 @@
+
+h1 {
+    color: green;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 60px;
+    font-weight: 200;
+    background-color: rgb(115, 243, 168);
+    border: solid 20px green;
+    padding: 20px;
+    margin: 30px;
+    text-align: center;
+}
+
+p {
+    color: green;
+    font-size: 25px ;
+}
+.contenedor {
+    margin: 10px;
+    padding: 5px;
+    border: solid 4px green;
+}
+ul {
+list-style-type: none;
+margin: 0;
+padding: 0;
+overflow: hidden;
+background-color: rgb(104, 229, 104);
+}
+
+li {
+    float: left;
+  }
+  
+li a {
+display: block;
+color: green;
+font-size: 25px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 100;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+
+h2 {
+    text-align: center;
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img {
+  text-align: center;
+}
+#formulario{
+    margin: 10px;
+    padding: 10px;
+    border: solid 3px green;
+    width: 600px;
+}
+
+input{
+    display: block;
+    width: 400px;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    border: 2px solid green;
+    border-radius: 4px;
+  }
+
+ 
+  #footer {
+    text-align: center;
+  }
